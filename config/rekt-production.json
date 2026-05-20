@@ -1,0 +1,33 @@
+{
+  "chainId": 999,
+  "network": "hyperevm",
+  "usdc": "0xb88339CB7199b77E23DB6E890353E22632Ba630f",
+  "bounceGlobalStorage": "0xa07d06383c1863c8A54d427aC890643d76cc03ff",
+  "hyperswapV2Router": "0xb4a9C4e6Ea8E2191d2FA5B380452a634Fb21240A",
+  "curve": {
+    "virtualLiquidityUsdc": "3000",
+    "curveSupply": "1000000000",
+    "graduationSupply": "250000000",
+    "graduationUsdcValue": "9000"
+  },
+  "feesBps": {
+    "protocol": 50,
+    "creator": 25,
+    "keeper": 1,
+    "total": 76
+  },
+  "trading": {
+    "minSeedUsdc": "20",
+    "minBuyUsdc": "10",
+    "minSellUsdc": "0"
+  },
+  "automation": {
+    "graduationKeeperMinHype": "0.02"
+  },
+  "leverageTokens": {
+    "source": "deployments/bounce-leverage-tokens.json",
+    "minLeverage": 3,
+    "excludeLeverage": [2],
+    "requireStable": true
+  }
+}

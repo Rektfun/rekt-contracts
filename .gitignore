@@ -1,0 +1,8 @@
+.env*
+!.env.example
+node_modules/
+artifacts/
+cache/
+coverage/
+typechain-types/
+npm-debug.log
